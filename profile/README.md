@@ -8,7 +8,7 @@ Each agent runs in a [Strands Box](https://github.com/strands-agents/box), under
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/boxfleet/.github/main/profile/how-it-fits-dark.svg">
-  <img src="https://raw.githubusercontent.com/boxfleet/.github/main/profile/how-it-fits-light.svg" alt="The operator gives Strands Box a policy. Strands Box permits or denies each action of the agent and sends its decisions to Fleet. The sensor sees the connections of the pod in the kernel and sends what happened to Fleet.">
+  <img src="https://raw.githubusercontent.com/boxfleet/.github/main/profile/how-it-fits-light.svg" alt="The operator gives Strands Box a policy. Strands Box permits or denies each request of the agent and sends its decisions to Fleet. The sensor sees the connections of the pod in the kernel and sends what happened to Fleet.">
 </picture>
 
 | Project | What it does |
