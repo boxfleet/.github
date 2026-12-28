@@ -22,7 +22,7 @@ To test your sandbox settings before you use them, see [boxtester](https://githu
 ## Start here
 
 - Install the operator with its [quick start](https://github.com/boxfleet/strands-box-operator#quick-start), or run [Fleet with simulated boxes](https://github.com/boxfleet/fleet#quick-start) on your machine.
-- Want to help? Pick a [good first issue](https://github.com/issues?q=org%3Aboxfleet+is%3Aopen+label%3A%22good+first+issue%22).
+- Want to help? Pick a [good first issue](https://github.com/search?q=org%3Aboxfleet+is%3Aopen+label%3A%22good+first+issue%22&type=issues).
 - Report a vulnerability in private, on the Security tab of the repository.
 
 These projects are not part of Strands Box and have no link to its maintainers.
