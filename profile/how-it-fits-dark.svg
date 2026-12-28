@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 302" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="The operator gives Strands Box a policy. Strands Box permits or denies each action of the agent and sends its decisions to Fleet. The sensor sees the connections of the pod in the kernel and sends what happened to Fleet."><defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#9198a1"/></marker></defs><rect x="318" y="16" width="264" height="236" rx="12" fill="#151b23" stroke="#3d444d" stroke-dasharray="5 4"/>
+<text x="334" y="42" font-size="13.5" fill="#9198a1">Agent pod</text>
+<rect x="16" y="60" width="212" height="82" rx="8" fill="#0d1117" stroke="#6f9bff" stroke-width="1.5"/>
+<text x="32" y="88" font-size="16" font-weight="600" fill="#f0f6fc">Operator</text>
+<text x="32" y="110" font-size="13.5" fill="#9198a1">Runs each agent in a box and</text>
+<text x="32" y="129" font-size="13.5" fill="#9198a1">gives it the current policy</text>
+<rect x="338" y="60" width="224" height="82" rx="8" fill="#0d1117" stroke="#3d444d" stroke-width="1.5"/>
+<text x="354" y="88" font-size="16" font-weight="600" fill="#f0f6fc">Strands Box</text>
+<text x="354" y="110" font-size="13.5" fill="#9198a1">Permits or denies each</text>
+<text x="354" y="129" font-size="13.5" fill="#9198a1">action of the agent</text>
+<rect x="338" y="182" width="224" height="52" rx="8" fill="#0d1117" stroke="#3d444d" stroke-width="1.5"/>
+<text x="354" y="210" font-size="16" font-weight="600" fill="#f0f6fc">Your agent</text>
+<rect x="672" y="60" width="212" height="82" rx="8" fill="#0d1117" stroke="#6f9bff" stroke-width="1.5"/>
+<text x="688" y="88" font-size="16" font-weight="600" fill="#f0f6fc">Fleet</text>
+<text x="688" y="110" font-size="13.5" fill="#9198a1">Shows calls, denials and</text>
+<text x="688" y="129" font-size="13.5" fill="#9198a1">policies live</text>
+<rect x="672" y="204" width="212" height="82" rx="8" fill="#0d1117" stroke="#6f9bff" stroke-width="1.5"/>
+<text x="688" y="232" font-size="16" font-weight="600" fill="#f0f6fc">Sensor</text>
+<text x="688" y="254" font-size="13.5" fill="#9198a1">Sees each TCP connection</text>
+<text x="688" y="273" font-size="13.5" fill="#9198a1">in the kernel</text>
+<path d="M228 101H332" fill="none" stroke="#9198a1" stroke-width="1.75" marker-end="url(#a)"/>
+<text x="273" y="91" font-size="13" text-anchor="middle" fill="#9198a1">policy</text>
+<path d="M562 101H666" fill="none" stroke="#9198a1" stroke-width="1.75" marker-end="url(#a)"/>
+<text x="625" y="91" font-size="13" text-anchor="middle" fill="#9198a1">decisions</text>
+<path d="M450 182V148" fill="none" stroke="#9198a1" stroke-width="1.75" marker-end="url(#a)"/>
+<text x="460" y="170" font-size="13" text-anchor="start" fill="#9198a1">actions</text>
+<path d="M582 245H666" fill="none" stroke="#9198a1" stroke-width="1.75" marker-end="url(#a)"/>
+<text x="625" y="270" font-size="13" text-anchor="middle" fill="#9198a1">connections</text>
+<path d="M778 204V148" fill="none" stroke="#9198a1" stroke-width="1.75" marker-end="url(#a)"/>
+<text x="788" y="180" font-size="13" text-anchor="start" fill="#9198a1">what happened</text></svg>
