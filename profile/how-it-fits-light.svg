@@ -2,8 +2,8 @@
 <text x="334" y="42" font-size="13.5" fill="#59636e">Agent pod</text>
 <rect x="16" y="60" width="212" height="82" rx="8" fill="#ffffff" stroke="#3b6fe0" stroke-width="1.5"/>
 <text x="32" y="88" font-size="16" font-weight="600" fill="#1f2328">Operator</text>
-<text x="32" y="110" font-size="13.5" fill="#59636e">Runs each agent in a box and</text>
-<text x="32" y="129" font-size="13.5" fill="#59636e">gives it the current policy</text>
+<text x="32" y="110" font-size="13.5" fill="#59636e">Runs each agent in a box</text>
+<text x="32" y="129" font-size="13.5" fill="#59636e">and gives it its policy</text>
 <rect x="338" y="60" width="224" height="82" rx="8" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
 <text x="354" y="88" font-size="16" font-weight="600" fill="#1f2328">Strands Box</text>
 <text x="354" y="110" font-size="13.5" fill="#59636e">Permits or denies each</text>
