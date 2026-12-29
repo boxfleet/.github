@@ -25,4 +25,4 @@ To test your sandbox settings before you use them, see [boxtester](https://githu
 - Want to help? Pick a [good first issue](https://github.com/search?q=org%3Aboxfleet+is%3Aopen+label%3A%22good+first+issue%22&type=issues).
 - Report a vulnerability in private, on the Security tab of the repository.
 
-These projects are not part of Strands Box and have no link to its maintainers.
+These projects are not part of Strands Box.
